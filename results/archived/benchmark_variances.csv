@@ -1,0 +1,9 @@
+Dataset,Recording_or_channel,Original_variance,MA_variance,EWMA_variance,KF_variance,MA_percent,EWMA_percent,KF_percent,Source_PNG
+Sleep,SC4001E0,6.08E-02,4.68E-02,4.17E-02,4.14E-02,23.07,31.52,31.95,original_figures/numerical_outputs/SC4001E0_Comp_Results.png
+Sleep,SC4011E0,7.53E-02,3.75E-02,4.41E-02,3.68E-02,50.11,41.38,51.05,original_figures/numerical_outputs/SC4011E0_Comp_Results.png
+Sleep,SC4021E0,1.24E-01,5.91E-02,7.13E-02,5.86E-02,52.33,42.43,52.73,original_figures/numerical_outputs/SC4021E0_Comp_Results.png
+Sleep,SC4032E0,6.21E-02,3.84E-02,4.29E-02,3.78E-02,38.16,30.92,39.14,original_figures/numerical_outputs/SC4032E0_Comp_Results.png
+Epilepsy,FP1-F3,2.52E-02,1.77E-02,1.91E-02,1.75E-02,29.88,24.19,30.47,original_figures/numerical_outputs/chb01_Ch5_Comp_Results.png
+Epilepsy,F3-C3,2.93E-02,2.53E-02,2.60E-02,2.53E-02,13.71,11.2,13.77,original_figures/numerical_outputs/chb01_Ch6_Comp_Results.png
+Epilepsy,C3-P3,4.77E-02,4.08E-02,4.20E-02,4.08E-02,14.56,11.89,14.54,original_figures/numerical_outputs/chb01_Ch7_Comp_Results.png
+Epilepsy,P3-O1,7.26E-02,6.33E-02,6.51E-02,6.33E-02,12.86,10.32,12.86,original_figures/numerical_outputs/chb01_Ch8_Comp_Results.png

@@ -1,0 +1,9 @@
+Dataset,Recording_or_channel,MA_percent,EWMA_percent,KF_percent,Modified_KF_percent
+Sleep,SC4001E0,23.07,31.52,31.95,30.41
+Sleep,SC4011E0,50.11,41.38,51.05,51.07
+Sleep,SC4021E0,52.33,42.43,52.73,53.73
+Sleep,SC4032E0,38.16,30.92,39.14,44.29
+Epilepsy,FP1-F3,29.88,24.19,30.47,35.03
+Epilepsy,F3-C3,13.71,11.2,13.77,13.71
+Epilepsy,C3-P3,14.56,11.89,14.54,15.55
+Epilepsy,P3-O1,12.86,10.32,12.86,13.9
