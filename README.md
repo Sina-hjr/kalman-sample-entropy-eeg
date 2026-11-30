@@ -23,7 +23,7 @@ Variance reduction rate (VRR) = `100 × (var(original) − var(filtered)) / var(
 
 ## Archived results
 
-Archived VRRs verified against the original MATLAB output screenshots and modified-filter plots (percentages, not a rerun). See [`vrr_verified.csv`](results/archived/vrr_verified.csv) and the [archived results index](results/archived/README.md). The report-only transcription is preserved separately.
+Archived VRRs verified against the original MATLAB output screenshots and modified-filter plots (percentages, not a rerun). See [`vrr_verified.csv`](results/archived/vrr_verified.csv) and the [archived results index](results/archived/README.md). The report-only transcription is preserved separately. To recreate the comparison plot without EEG data or the external entropy function, run `run('results/archived/plot_reported_vrr.m')` in MATLAB from the repository root.
 
 | Dataset | Recording/channel | MA | EWMA | KF | Modified KF |
 |---|---|---:|---:|---:|---:|
@@ -64,6 +64,7 @@ functions/         # Windowed entropy, Kalman filters, EWMA, EDF loading and sha
 third_party/       # Licensed 1/f noise generator and external entropy dependency setup
 results/archived/  # Verified VRR table, comparison chart and original figures
 tests/             # MATLAB smoke checks
+.gitignore         # Excludes local datasets, dependencies and generated outputs
 ```
 
 ## Setup and usage
@@ -104,7 +105,7 @@ run('experiments/benchmark_sleep.m');
 run('experiments/kalman_modified_sleep.m');
 ```
 
-Edit `selection` at the top of each EEG script to choose a different channel or recording. Sleep segments are preserved in `functions/load_example_eeg.m`. Results are written to `results/runs/` (ignored by Git), including a metrics CSV, entropy series MAT file and figure. The original standard-filter scripts are also available as `kalman_sleep.m` and `kalman_epilepsy.m` in `experiments/`.
+Edit `selection` at the top of each EEG script to choose a different channel or recording. Use the same selection when comparing methods: the standard and benchmark sleep scripts default to SC4032E0, whereas the modified sleep script defaults to SC4021E0, as in the original scripts. Sleep segments are preserved in `functions/load_example_eeg.m`. Results are written to `results/runs/` (ignored by Git), including a metrics CSV, entropy series MAT file and figure. The original standard-filter scripts are also available as `kalman_sleep.m` and `kalman_epilepsy.m` in `experiments/`.
 
 To run the included checks:
 
@@ -127,7 +128,6 @@ addpath('tests'); test_filters;
 - Kemp, B., et al. (2000). *Analysis of a sleep-dependent neuronal feedback loop: the slow-wave microcontinuity of the EEG*. IEEE Transactions on Biomedical Engineering, 47(9), 1185–1194. [DOI](https://doi.org/10.1109/10.867928).
 - Sleep-EDF Database Expanded. PhysioNet. [DOI](https://doi.org/10.13026/C2X676).
 - Little, M. A., et al. (2007). *Exploiting nonlinear recurrence and fractal scaling properties for voice disorder detection*. BioMedical Engineering OnLine, 6:23. [DOI](https://doi.org/10.1186/1475-925X-6-23).
-
 - Lee, K. (2012). [Sample Entropy](https://www.mathworks.com/matlabcentral/fileexchange/35784-sample-entropy). MATLAB Central File Exchange. Original sample entropy implementation credited in the KF-EN source.
 
 See [THIRD_PARTY.md](THIRD_PARTY.md) for software attribution and component licenses.
