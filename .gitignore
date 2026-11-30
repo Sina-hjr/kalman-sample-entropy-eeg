@@ -1,0 +1,22 @@
+# Raw datasets and generated experiment outputs
+/data/
+/results/runs/
+*.edf
+*.bdf
+*.mat
+*.asv
+
+# External dependency (download from upstream; see third_party/README.md)
+/third_party/SampEnVar.m
+
+# MATLAB caches and local settings
+slprj/
+*.slxc
+*.mex*
+.matlab/
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
